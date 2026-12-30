@@ -14,7 +14,6 @@ log() {
 # RPM packages list
 declare -A RPM_PACKAGES=(
   ["fedora"]="\
-    guestfs-tools \
     kitty \
     libvirt \
     libvirt-daemon-config-network \
